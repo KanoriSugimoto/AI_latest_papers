@@ -2231,3 +2231,7 @@ CanopyFormer: Attention-Guided SegFormer for Explainable Forest Cover Segmentati
 Redesigning Neural Networks to Not be Confidently Wrong even to Strong Adversarial Attacks
 Memory as the Backbone: A Dual-Store Associative Memory Architecture for Visual Recognition
 Forget Vectors at Play: Universal Input Perturbations Driving Machine Unlearning in Image Classification and Generation
+Few-shot Task Learning via Compositional Concept Inference
+Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit
+Performance Evaluation of Low-Cost Machine Vision Cameras for Image-Based Grasp Verification
+Corrupting Attention: Evasion-Based Adversarial Attacks on Encoder Attention in Detection Transformers
