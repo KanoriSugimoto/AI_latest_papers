@@ -2237,3 +2237,8 @@ Performance Evaluation of Low-Cost Machine Vision Cameras for Image-Based Grasp 
 Corrupting Attention: Evasion-Based Adversarial Attacks on Encoder Attention in Detection Transformers
 Demystification of Few-shot and One-shot Learning
 Just Leaf It: Accelerating Diffusion Classifiers with Hierarchical Class Pruning
+Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection
+Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization
+Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention
+Distributed Inference of Mixers via Pipelined Lookup-table Encoding
+H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
