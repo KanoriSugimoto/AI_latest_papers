@@ -2243,3 +2243,10 @@ Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream 
 Distributed Inference of Mixers via Pipelined Lookup-table Encoding
 H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
 Adversarial Transferability as a Layerwise Representation Probe in Robust Deep Neural Networks
+EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving
+On Communication-Efficient Training of Ensembles in Federated Learning
+Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks
+DBOD: Drift-Budgeted Source-Free Few-Shot Object Detection
+Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection
+HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification
+Deep Transfer Learning: Model Framework and Error Analysis
