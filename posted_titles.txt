@@ -2254,3 +2254,6 @@ Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-
 MinuNet: Efficiency-driven design for volumetric medical image segmentation
 MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series
 Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models
+Classifying Protein Crystallization Trial Images Using Subordinate Color Channel
+ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency
+Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery
