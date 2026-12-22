@@ -2257,3 +2257,11 @@ Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Mod
 Classifying Protein Crystallization Trial Images Using Subordinate Color Channel
 ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency
 Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery
+ParaGen-Bench: A Benchmark for Neural Network Parameter Generation
+One-Shot Separation Theorems
+Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation
+Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule
+Does Where Matter? Understanding Positional Debias in Vision Foundation Models
+Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation
+DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks
+Reframing GUI Grounding as Intent-Level Object Detection
