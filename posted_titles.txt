@@ -2265,3 +2265,9 @@ Does Where Matter? Understanding Positional Debias in Vision Foundation Models
 Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation
 DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks
 Reframing GUI Grounding as Intent-Level Object Detection
+Self-Distillation for Multi-Objective Alignment
+The Impact of Performance Variability on Neural Network Evaluation and its Implications for Model Design
+SEED: Targeted Data Selection via Doubly Calibrated Graphs
+Similarity-covariant Gaussian derivative residual networks for joint generalisation over scales and image orientations
+SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation
+The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian
